@@ -1,0 +1,269 @@
+{
+  "regulation_name": "医疗机构感染预防与控制规范",
+  "issuing_organization": "国家卫生健康委员会",
+  "published_date": "2019-05-18",
+  "version": "2019",
+  "description": "医疗机构感染预防与控制基本要求及考核标准",
+  "clauses": [
+    {
+      "clause_number": "I.1.1",
+      "title": "医院感染发病率",
+      "content": "医院感染新发病率应≤8%，其中重症监护病房医院感染发病率应≤10%",
+      "keywords": ["医院感染", "感染发病率", "院内感染"],
+      "indicator": {
+        "metric_name": "医院感染新发病率",
+        "threshold": 8,
+        "operator": "<=",
+        "unit": "%",
+        "description": "住院患者新发院内感染比例"
+      }
+    },
+    {
+      "clause_number": "I.1.2",
+      "title": "重症监护病房医院感染发病率",
+      "content": "ICU（综合ICU）医院感染发病率应≤10%",
+      "keywords": ["ICU感染", "重症监护", "器械相关感染"],
+      "indicator": {
+        "metric_name": "ICU医院感染发病率",
+        "threshold": 10,
+        "operator": "<=",
+        "unit": "%",
+        "description": "ICU患者新发感染比例"
+      }
+    },
+    {
+      "clause_number": "I.2.1",
+      "title": "呼吸机相关肺炎发病率",
+      "content": "呼吸机相关肺炎（VAP）发病率应≤10例/千机械通气日",
+      "keywords": ["呼吸机相关肺炎", "VAP", "器械相关感染"],
+      "indicator": {
+        "metric_name": "呼吸机相关肺炎发病率",
+        "threshold": 10,
+        "operator": "<=",
+        "unit": "例/千机械通气日",
+        "description": "每千机械通气日发生VAP例数"
+      }
+    },
+    {
+      "clause_number": "I.2.2",
+      "title": "中央导管相关血流感染发病率",
+      "content": "中央导管相关血流感染（CLABSI）发病率应≤5例/千导管日",
+      "keywords": ["中央导管", "血流感染", "CLABSI", "器械相关感染"],
+      "indicator": {
+        "metric_name": "中央导管相关血流感染发病率",
+        "threshold": 5,
+        "operator": "<=",
+        "unit": "例/千导管日",
+        "description": "每千导管日发生CLABSI例数"
+      }
+    },
+    {
+      "clause_number": "I.2.3",
+      "title": "导尿管相关尿路感染发病率",
+      "content": "导尿管相关尿路感染（CAUTI）发病率应≤5例/千导尿管日",
+      "keywords": ["导尿管", "尿路感染", "CAUTI", "器械相关感染"],
+      "indicator": {
+        "metric_name": "导尿管相关尿路感染发病率",
+        "threshold": 5,
+        "operator": "<=",
+        "unit": "例/千导尿管日",
+        "description": "每千导尿管日发生CAUTI例数"
+      }
+    },
+    {
+      "clause_number": "I.3.1",
+      "title": "手术部位感染率",
+      "content": "手术部位感染（SSI）发生率：清洁切口应≤1.5%，清洁-污染切口应≤4%，污染切口应≤10%",
+      "keywords": ["手术部位感染", "SSI", "外科感染"],
+      "indicator": {
+        "metric_name": "清洁切口手术部位感染率",
+        "threshold": 1.5,
+        "operator": "<=",
+        "unit": "%",
+        "description": "I类切口手术部位感染比例"
+      }
+    },
+    {
+      "clause_number": "I.4.1",
+      "title": "多重耐药菌感染发生率",
+      "content": "多重耐药菌（MDRO）感染发生率应≤0.5%",
+      "keywords": ["多重耐药菌", "MDRO", "耐药菌感染"],
+      "indicator": {
+        "metric_name": "多重耐药菌感染发生率",
+        "threshold": 0.5,
+        "operator": "<=",
+        "unit": "%",
+        "description": "住院患者新发MDRO感染比例"
+      }
+    },
+    {
+      "clause_number": "I.4.2",
+      "title": "耐甲氧西林金黄色葡萄球菌（MRSA）检出率",
+      "content": "MRSA检出率占金黄色葡萄球菌分离株的比例应≤35%",
+      "keywords": ["MRSA", "耐甲氧西林", "金黄色葡萄球菌"],
+      "indicator": {
+        "metric_name": "MRSA检出率",
+        "threshold": 35,
+        "operator": "<=",
+        "unit": "%",
+        "description": "MRSA占金葡菌分离株比例"
+      }
+    },
+    {
+      "clause_number": "I.5.1",
+      "title": "手卫生依从率",
+      "content": "医务人员手卫生依从率应≥80%，重点部门应≥95%",
+      "keywords": ["手卫生", "依从率", "手部卫生"],
+      "indicator": {
+        "metric_name": "手卫生依从率",
+        "threshold": 80,
+        "operator": ">=",
+        "unit": "%",
+        "description": "医务人员正确执行手卫生的比例"
+      }
+    },
+    {
+      "clause_number": "I.5.2",
+      "title": "手卫生正确率",
+      "content": "手卫生正确率应≥85%",
+      "keywords": ["手卫生正确率", "手部卫生"],
+      "indicator": {
+        "metric_name": "手卫生正确率",
+        "threshold": 85,
+        "operator": ">=",
+        "unit": "%",
+        "description": "手卫生操作符合规范的比例"
+      }
+    },
+    {
+      "clause_number": "I.6.1",
+      "title": "环境清洁消毒合格率",
+      "content": "医疗机构环境清洁消毒质量合格率应≥90%",
+      "keywords": ["环境消毒", "清洁消毒", "环境卫生"],
+      "indicator": {
+        "metric_name": "环境清洁消毒合格率",
+        "threshold": 90,
+        "operator": ">=",
+        "unit": "%",
+        "description": "环境清洁消毒质量监测合格比例"
+      }
+    },
+    {
+      "clause_number": "I.6.2",
+      "title": "消毒物品合格率",
+      "content": "消毒物品（高、中、低度危险性物品）抽检合格率应≥95%",
+      "keywords": ["消毒物品", "消毒质量"],
+      "indicator": {
+        "metric_name": "消毒物品合格率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "消毒物品生物监测合格比例"
+      }
+    },
+    {
+      "clause_number": "I.7.1",
+      "title": "医院感染聚集性事件报告率",
+      "content": "发生医院感染聚集性事件时，应在24小时内向感染管理部门报告，报告率应=100%",
+      "keywords": ["感染聚集", "暴发报告", "院感报告"],
+      "indicator": {
+        "metric_name": "感染聚集事件24小时报告率",
+        "threshold": 100,
+        "operator": "==",
+        "unit": "%",
+        "description": "24小时内报告的感染聚集事件比例"
+      }
+    },
+    {
+      "clause_number": "I.8.1",
+      "title": "抗菌药物治疗前病原学送检率",
+      "content": "住院患者抗菌药物治疗前病原学送检率应≥50%",
+      "keywords": ["病原学送检", "抗菌药物", "治疗前送检"],
+      "indicator": {
+        "metric_name": "抗菌药物治疗前病原学送检率",
+        "threshold": 50,
+        "operator": ">=",
+        "unit": "%",
+        "description": "使用抗菌药物前送检病原学的比例"
+      }
+    },
+    {
+      "clause_number": "I.8.2",
+      "title": "特殊级抗菌药物会诊率",
+      "content": "特殊级抗菌药物使用前应经抗感染专业药师或医师会诊，会诊率应≥90%",
+      "keywords": ["特殊级抗菌药物", "会诊", "用药会诊"],
+      "indicator": {
+        "metric_name": "特殊级抗菌药物会诊率",
+        "threshold": 90,
+        "operator": ">=",
+        "unit": "%",
+        "description": "特殊级抗菌药物使用前会诊比例"
+      }
+    },
+    {
+      "clause_number": "I.9.1",
+      "title": "医疗废物分类收集率",
+      "content": "医疗废物应按类别分类收集，分类收集率应=100%",
+      "keywords": ["医疗废物", "分类收集", "废物管理"],
+      "indicator": {
+        "metric_name": "医疗废物分类收集率",
+        "threshold": 100,
+        "operator": "==",
+        "unit": "%",
+        "description": "正确分类收集医疗废物的比例"
+      }
+    },
+    {
+      "clause_number": "I.9.2",
+      "title": "医疗废物处置合格率",
+      "content": "医疗废物处置应符合规范，处置合格率应=100%",
+      "keywords": ["医疗废物处置", "废物处理"],
+      "indicator": {
+        "metric_name": "医疗废物处置合格率",
+        "threshold": 100,
+        "operator": "==",
+        "unit": "%",
+        "description": "医疗废物处置符合规范的比例"
+      }
+    },
+    {
+      "clause_number": "I.10.1",
+      "title": "职业暴露报告率",
+      "content": "发生职业暴露后应在24小时内报告，报告率应≥95%",
+      "keywords": ["职业暴露", "针刺伤", "暴露报告"],
+      "indicator": {
+        "metric_name": "职业暴露24小时报告率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "职业暴露后24小时内报告比例"
+      }
+    },
+    {
+      "clause_number": "I.11.1",
+      "title": "感染管理专职人员配置",
+      "content": "三级医院应配备感染管理专职人员不少于工作人员总数的0.5%",
+      "keywords": ["感染管理人员配置", "专职人员"],
+      "indicator": {
+        "metric_name": "感染管理专职人员占比",
+        "threshold": 0.5,
+        "operator": ">=",
+        "unit": "%",
+        "description": "感染管理专职人员占职工总数比例"
+      }
+    },
+    {
+      "clause_number": "I.12.1",
+      "title": "感染监测覆盖率",
+      "content": "医院感染监测应覆盖所有住院病区，监测覆盖率达到100%",
+      "keywords": ["感染监测", "监测覆盖"],
+      "indicator": {
+        "metric_name": "感染监测覆盖率",
+        "threshold": 100,
+        "operator": ">=",
+        "unit": "%",
+        "description": "开展感染监测的住院病区比例"
+      }
+    }
+  ]
+}

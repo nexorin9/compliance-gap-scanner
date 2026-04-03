@@ -1,0 +1,70 @@
+{
+  "regulations": [
+    {
+      "id": "reg_001",
+      "name": "三级医院评审标准",
+      "source": "国家卫生健康委员会",
+      "published_date": "2022-12",
+      "file_path": "grade_review_standards.json",
+      "clauses": [
+        {
+          "id": "clause_001",
+          "clause_number": "3.1.1",
+          "title": "床位使用率",
+          "content": "普通病房床位使用率≥90%，平均住院日≤10天",
+          "keywords": ["床位使用率", "平均住院日", "病房"]
+        },
+        {
+          "id": "clause_002",
+          "clause_number": "3.1.2",
+          "title": "手术质量",
+          "content": "手术科室手术量≥1000例/年，一类切口手术部位感染率≤0.5%",
+          "keywords": ["手术量", "感染率", "一类切口"]
+        },
+        {
+          "id": "clause_003",
+          "clause_number": "3.2.1",
+          "title": "医疗质量",
+          "content": "住院患者病历合格率≥95%，甲级病历率≥90%",
+          "keywords": ["病历合格率", "甲级病历率", "病历"]
+        },
+        {
+          "id": "clause_004",
+          "clause_number": "3.2.2",
+          "title": "药事管理",
+          "content": "药占比≤30%，抗菌药物使用率≤60%，抗菌药物使用强度≤40DDDs",
+          "keywords": ["药占比", "抗菌药物使用率", "DDDs"]
+        },
+        {
+          "id": "clause_005",
+          "clause_number": "3.3.1",
+          "title": "护理质量",
+          "content": "护理合格率≥98%，患者满意度≥90%",
+          "keywords": ["护理合格率", "患者满意度"]
+        },
+        {
+          "id": "clause_006",
+          "clause_number": "3.3.2",
+          "title": "院感控制",
+          "content": "院内感染发生率≤8%，ICU导尿管相关泌尿道感染率≤1‰",
+          "keywords": ["感染发生率", "ICU", "导尿管"]
+        },
+        {
+          "id": "clause_007",
+          "clause_number": "4.1.1",
+          "title": "医院管理",
+          "content": "平均住院日≤12天，床位周转次数≥20次/年",
+          "keywords": ["平均住院日", "床位周转次数"]
+        },
+        {
+          "id": "clause_008",
+          "clause_number": "4.1.2",
+          "title": "资源配置",
+          "content": "卫生技术人员占全院职工比例≥80%，床护比≥1:0.4",
+          "keywords": ["卫生技术人员", "床护比"]
+        }
+      ]
+    }
+  ],
+  "description": "用于测试指标抽取功能的模拟法规数据"
+}

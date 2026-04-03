@@ -1,0 +1,282 @@
+{
+  "version": "1.0",
+  "description": "指标口径映射配置文件，包含院内数据指标名与法规指标名的对应关系",
+  "mappings": [
+    {
+      "alias": "床位利用率",
+      "canonical_name": "床位使用率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "病床使用率",
+      "canonical_name": "床位使用率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "病床利用率",
+      "canonical_name": "床位使用率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "平均住院天数",
+      "canonical_name": "平均住院日",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "住院平均天数",
+      "canonical_name": "平均住院日",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "床位周转次",
+      "canonical_name": "床位周转次数",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "病床周转次数",
+      "canonical_name": "床位周转次数",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "手术例数",
+      "canonical_name": "手术量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "手术次数",
+      "canonical_name": "手术量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "门诊人次",
+      "canonical_name": "门诊量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "门诊人次数",
+      "canonical_name": "门诊量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "急诊人次",
+      "canonical_name": "急诊量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "急诊人次数",
+      "canonical_name": "急诊量",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "院内感染率",
+      "canonical_name": "感染发生率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "感染率",
+      "canonical_name": "感染发生率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "住院死亡率",
+      "canonical_name": "死亡率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "入院死亡率",
+      "canonical_name": "死亡率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "抢救成功次数",
+      "canonical_name": "抢救成功率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "药品占比",
+      "canonical_name": "药占比",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "耗占比",
+      "canonical_name": "耗材占比",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "检查费用占比",
+      "canonical_name": "检查占比",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "甲级病历合格率",
+      "canonical_name": "甲级病历率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "病历甲级率",
+      "canonical_name": "甲级病历率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "患者满意度",
+      "canonical_name": "满意度",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "患者满意率",
+      "canonical_name": "满意度",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "满意率",
+      "canonical_name": "满意度",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "平均响应时间",
+      "canonical_name": "响应时间",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "平均等待时间",
+      "canonical_name": "等待时间",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "任务完成率",
+      "canonical_name": "完成率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "及时完成率",
+      "canonical_name": "及时率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "数据准确率",
+      "canonical_name": "准确率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "服务覆盖率",
+      "canonical_name": "覆盖率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "医保参保率",
+      "canonical_name": "参保率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "医保报销率",
+      "canonical_name": "报销率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "次均医疗费用",
+      "canonical_name": "次均费用",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "人均费用",
+      "canonical_name": "人均费用",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "人均医疗费用",
+      "canonical_name": "人均费用",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "医疗费用",
+      "canonical_name": "次均费用",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "人员配比",
+      "canonical_name": "人力配比",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "护士床位比",
+      "canonical_name": "护床比",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "ICU占用率",
+      "canonical_name": "ICU床位使用率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "并发症发生率",
+      "canonical_name": "手术并发症发生率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "输血反应率",
+      "canonical_name": "输血反应发生率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "医嘱准确率",
+      "canonical_name": "医嘱合格率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "首页完整率",
+      "canonical_name": "病案首页完整率",
+      "source": "predefined",
+      "description": ""
+    },
+    {
+      "alias": "病案合格率",
+      "canonical_name": "病案质量合格率",
+      "source": "predefined",
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "regulation_name": "基本医疗保险定点医疗机构服务协议",
+  "issuing_organization": "国家医疗保障局",
+  "published_date": "2021-06-15",
+  "version": "2021",
+  "description": "基本医疗保险定点医疗机构服务协议管理规范，用于医保费用审核与合规管理",
+  "clauses": [
+    {
+      "clause_number": "M.1.1",
+      "title": "医保患者就诊率",
+      "content": "定点医疗机构医保患者就诊人数占总诊疗人数比例应不低于30%",
+      "keywords": ["医保患者", "就诊率", "定点机构"],
+      "indicator": {
+        "metric_name": "医保患者就诊率",
+        "threshold": 30,
+        "operator": ">=",
+        "unit": "%",
+        "description": "医保患者占门诊总人次比例"
+      }
+    },
+    {
+      "clause_number": "M.1.2",
+      "title": "医保患者住院率",
+      "content": "定点医疗机构医保患者住院人数占出院总人数比例应不低于40%",
+      "keywords": ["医保住院", "医保患者"],
+      "indicator": {
+        "metric_name": "医保患者住院率",
+        "threshold": 40,
+        "operator": ">=",
+        "unit": "%",
+        "description": "医保患者占出院患者总人数比例"
+      }
+    },
+    {
+      "clause_number": "M.2.1",
+      "title": "次均门诊费用增长率",
+      "content": "医保患者次均门诊费用年度增长率应控制在上一年度本市CPI涨幅的1.5倍以内",
+      "keywords": ["次均费用", "门诊费用", "费用增长"],
+      "indicator": {
+        "metric_name": "次均门诊费用增长率",
+        "threshold": 8,
+        "operator": "<=",
+        "unit": "%",
+        "description": "医保患者次均门诊费用同比增长率上限"
+      }
+    },
+    {
+      "clause_number": "M.2.2",
+      "title": "次均住院费用增长率",
+      "content": "医保患者次均住院费用年度增长率应控制在上一年度本市CPI涨幅的1.5倍以内",
+      "keywords": ["次均费用", "住院费用", "费用增长"],
+      "indicator": {
+        "metric_name": "次均住院费用增长率",
+        "threshold": 8,
+        "operator": "<=",
+        "unit": "%",
+        "description": "医保患者次均住院费用同比增长率上限"
+      }
+    },
+    {
+      "clause_number": "M.3.1",
+      "title": "药品费用占比",
+      "content": "医保患者药品费用占医疗总费用比例应≤30%",
+      "keywords": ["药品费用占比", "药占比", "药品管控"],
+      "indicator": {
+        "metric_name": "医保患者药品费用占比",
+        "threshold": 30,
+        "operator": "<=",
+        "unit": "%",
+        "description": "药品收入占医保患者总医疗费用比例"
+      }
+    },
+    {
+      "clause_number": "M.3.2",
+      "title": "耗材费用占比",
+      "content": "医保患者高值耗材费用占医疗总费用比例应≤20%",
+      "keywords": ["耗材费用占比", "高值耗材"],
+      "indicator": {
+        "metric_name": "医保患者耗材费用占比",
+        "threshold": 20,
+        "operator": "<=",
+        "unit": "%",
+        "description": "高值耗材占医保患者总医疗费用比例"
+      }
+    },
+    {
+      "clause_number": "M.4.1",
+      "title": "检查费用占比",
+      "content": "医保患者检查费用占医疗总费用比例应≤15%",
+      "keywords": ["检查费用占比", "检查化验"],
+      "indicator": {
+        "metric_name": "医保患者检查费用占比",
+        "threshold": 15,
+        "operator": "<=",
+        "unit": "%",
+        "description": "检查收入占医保患者总医疗费用比例"
+      }
+    },
+    {
+      "clause_number": "M.5.1",
+      "title": "DRG/DIP入组准确率",
+      "content": "医保DRG/DIP付费病例入组准确率应≥95%",
+      "keywords": ["DRG入组", "DIP入组", "入组准确率"],
+      "indicator": {
+        "metric_name": "DRG/DIP入组准确率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "DRG/DIP付费病例正确入组比例"
+      }
+    },
+    {
+      "clause_number": "M.5.2",
+      "title": "DRG/DIP低标准入院率",
+      "content": "DRG/DIP低标准入院率（住院日≤2天）应≤5%",
+      "keywords": ["低标准入院", "分解住院"],
+      "indicator": {
+        "metric_name": "DRG/DIP低标准入院率",
+        "threshold": 5,
+        "operator": "<=",
+        "unit": "%",
+        "description": "住院≤2天的DRG病例比例"
+      }
+    },
+    {
+      "clause_number": "M.6.1",
+      "title": "重复住院率",
+      "content": "同一患者15天内因同一疾病重复住院率应≤3%",
+      "keywords": ["重复住院", "分解住院", "15天再入院"],
+      "indicator": {
+        "metric_name": "15天内重复住院率",
+        "threshold": 3,
+        "operator": "<=",
+        "unit": "%",
+        "description": "15天内因同一疾病再次住院比例"
+      }
+    },
+    {
+      "clause_number": "M.7.1",
+      "title": "医保目录内药品使用率",
+      "content": "医保患者使用目录内药品品种数占处方药品总品种数比例应≥90%",
+      "keywords": ["医保目录", "药品使用率", "目录内药品"],
+      "indicator": {
+        "metric_name": "医保目录内药品使用率",
+        "threshold": 90,
+        "operator": ">=",
+        "unit": "%",
+        "description": "使用医保目录内药品品种占比"
+      }
+    },
+    {
+      "clause_number": "M.7.2",
+      "title": "医保目录内诊疗项目使用率",
+      "content": "医保患者使用目录内诊疗项目占总诊疗项目比例应≥85%",
+      "keywords": ["医保目录", "诊疗项目"],
+      "indicator": {
+        "metric_name": "医保目录内诊疗项目使用率",
+        "threshold": 85,
+        "operator": ">=",
+        "unit": "%",
+        "description": "使用医保目录内诊疗项目占比"
+      }
+    },
+    {
+      "clause_number": "M.8.1",
+      "title": "医疗服务质量合格率",
+      "content": "医保定点医疗机构医疗服务质量考核合格率应≥90%",
+      "keywords": ["服务质量", "考核合格"],
+      "indicator": {
+        "metric_name": "医疗服务质量合格率",
+        "threshold": 90,
+        "operator": ">=",
+        "unit": "%",
+        "description": "医保服务质量考核合格比例"
+      }
+    },
+    {
+      "clause_number": "M.8.2",
+      "title": "患者满意度",
+      "content": "医保患者满意度调查得分应≥85分（百分制）",
+      "keywords": ["患者满意度", "满意度调查"],
+      "indicator": {
+        "metric_name": "医保患者满意度",
+        "threshold": 85,
+        "operator": ">=",
+        "unit": "分",
+        "description": "医保患者满意度调查得分"
+      }
+    },
+    {
+      "clause_number": "M.9.1",
+      "title": "自费项目告知率",
+      "content": "使用医保目录外药品、诊疗项目时应取得患者或家属书面同意，告知率应=100%",
+      "keywords": ["自费项目", "知情同意", "告知率"],
+      "indicator": {
+        "metric_name": "自费项目书面告知率",
+        "threshold": 100,
+        "operator": "==",
+        "unit": "%",
+        "description": "使用自费项目前取得书面同意的比例"
+      }
+    },
+    {
+      "clause_number": "M.10.1",
+      "title": "费用结算及时率",
+      "content": "医保费用结算应在患者出院后15个工作日内完成，及时率应≥99%",
+      "keywords": ["费用结算", "结算及时率"],
+      "indicator": {
+        "metric_name": "医保费用结算及时率",
+        "threshold": 99,
+        "operator": ">=",
+        "unit": "%",
+        "description": "15个工作日内完成费用结算的比例"
+      }
+    },
+    {
+      "clause_number": "M.10.2",
+      "title": "申诉处理及时率",
+      "content": "医保费用审核申诉应在10个工作日内回复，处理及时率应≥95%",
+      "keywords": ["申诉处理", "费用审核"],
+      "indicator": {
+        "metric_name": "申诉处理及时率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "10个工作日内回复申诉的比例"
+      }
+    },
+    {
+      "clause_number": "M.11.1",
+      "title": "分解住院识别率",
+      "content": "应建立分解住院识别机制，分解住院率应≤2%",
+      "keywords": ["分解住院", "挂床住院"],
+      "indicator": {
+        "metric_name": "分解住院率",
+        "threshold": 2,
+        "operator": "<=",
+        "unit": "%",
+        "description": "被识别为分解住院的比例"
+      }
+    },
+    {
+      "clause_number": "M.12.1",
+      "title": "过渡检查识别率",
+      "content": "应控制不必要的大型检查，过度检查率应≤10%",
+      "keywords": ["过度检查", "大型检查"],
+      "indicator": {
+        "metric_name": "过度检查率",
+        "threshold": 10,
+        "operator": "<=",
+        "unit": "%",
+        "description": "被认定为过度检查的比例"
+      }
+    },
+    {
+      "clause_number": "M.13.1",
+      "title": "虚构医疗服务识别率",
+      "content": "严禁虚构医疗服务，虚构服务发生率应=0%",
+      "keywords": ["虚构服务", "欺诈行为", "虚假医疗"],
+      "indicator": {
+        "metric_name": "虚构医疗服务发生率",
+        "threshold": 0,
+        "operator": "==",
+        "unit": "%",
+        "description": "虚构医疗服务的发生率（应为零）"
+      }
+    }
+  ]
+}

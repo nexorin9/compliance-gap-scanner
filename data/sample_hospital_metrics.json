@@ -1,0 +1,1062 @@
+{
+  "generated_at": "2024-03-15T10:30:00",
+  "departments": [
+    "内科",
+    "外科",
+    "妇产科",
+    "儿科",
+    "急诊科",
+    "ICU",
+    "手术室",
+    "检验科",
+    "影像科",
+    "药剂科"
+  ],
+  "metric_names": [
+    "床位使用率",
+    "平均住院日",
+    "床位周转次数",
+    "手术量",
+    "门诊量",
+    "急诊量",
+    "感染发生率",
+    "死亡率",
+    "抢救成功率",
+    "药占比",
+    "耗材占比",
+    "检查占比",
+    "甲级病历率",
+    "病历合格率",
+    "处方合格率",
+    "护理合格率",
+    "满意度",
+    "完成率",
+    "次均费用",
+    "ICU床位使用率"
+  ],
+  "periods": [
+    "2024Q1"
+  ],
+  "metrics": [
+    {
+      "department": "内科",
+      "metric_name": "床位使用率",
+      "value": 92.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "平均住院日",
+      "value": 8.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "内科",
+      "metric_name": "床位周转次数",
+      "value": 32.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "次"
+    },
+    {
+      "department": "内科",
+      "metric_name": "手术量",
+      "value": 350,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "例"
+    },
+    {
+      "department": "内科",
+      "metric_name": "门诊量",
+      "value": 12500,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "内科",
+      "metric_name": "急诊量",
+      "value": 2800,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "内科",
+      "metric_name": "感染发生率",
+      "value": 1.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "死亡率",
+      "value": 0.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "抢救成功率",
+      "value": 94.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "药占比",
+      "value": 35.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "床位使用率",
+      "value": 88.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "平均住院日",
+      "value": 9.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "外科",
+      "metric_name": "床位周转次数",
+      "value": 28.7,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "次"
+    },
+    {
+      "department": "外科",
+      "metric_name": "手术量",
+      "value": 580,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "例"
+    },
+    {
+      "department": "外科",
+      "metric_name": "门诊量",
+      "value": 8200,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "外科",
+      "metric_name": "急诊量",
+      "value": 1950,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "外科",
+      "metric_name": "感染发生率",
+      "value": 2.1,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "死亡率",
+      "value": 1.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "抢救成功率",
+      "value": 91.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "药占比",
+      "value": 32.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "耗材占比",
+      "value": 28.4,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "甲级病历率",
+      "value": 92.1,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "床位使用率",
+      "value": 95.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "平均住院日",
+      "value": 5.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "手术量",
+      "value": 420,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "例"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "门诊量",
+      "value": 9800,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "急诊量",
+      "value": 1650,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "感染发生率",
+      "value": 0.9,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "死亡率",
+      "value": 0.1,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "抢救成功率",
+      "value": 97.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "药占比",
+      "value": 28.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "床位使用率",
+      "value": 89.7,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "平均住院日",
+      "value": 6.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "床位周转次数",
+      "value": 38.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "次"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "门诊量",
+      "value": 15200,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "急诊量",
+      "value": 3200,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "感染发生率",
+      "value": 2.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "死亡率",
+      "value": 0.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "抢救成功率",
+      "value": 96.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "药占比",
+      "value": 38.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "床位使用率",
+      "value": 96.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "平均住院日",
+      "value": 4.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "急诊量",
+      "value": 8500,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "抢救成功率",
+      "value": 93.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "感染发生率",
+      "value": 1.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "ICU床位使用率",
+      "value": 88.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "平均住院日",
+      "value": 7.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "天"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "感染发生率",
+      "value": 2.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "死亡率",
+      "value": 8.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "抢救成功率",
+      "value": 85.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "手术量",
+      "value": 1250,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "例"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "手术并发症发生率",
+      "value": 1.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "感染发生率",
+      "value": 0.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "检验科",
+      "metric_name": "完成率",
+      "value": 98.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "检验科",
+      "metric_name": "准确率",
+      "value": 99.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "检验科",
+      "metric_name": "及时率",
+      "value": 96.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "影像科",
+      "metric_name": "完成率",
+      "value": 97.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "影像科",
+      "metric_name": "准确率",
+      "value": 98.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "影像科",
+      "metric_name": "及时率",
+      "value": 94.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "影像科",
+      "metric_name": "等待时间",
+      "value": 25.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "分钟"
+    },
+    {
+      "department": "药剂科",
+      "metric_name": "处方合格率",
+      "value": 98.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "药剂科",
+      "metric_name": "药占比",
+      "value": 32.1,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "药剂科",
+      "metric_name": "及时率",
+      "value": 97.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "耗材占比",
+      "value": 22.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "检查占比",
+      "value": 15.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "甲级病历率",
+      "value": 90.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "病历合格率",
+      "value": 95.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "护理合格率",
+      "value": 96.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "满意度",
+      "value": 92.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "完成率",
+      "value": 96.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "内科",
+      "metric_name": "次均费用",
+      "value": 2850.0,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "元"
+    },
+    {
+      "department": "外科",
+      "metric_name": "检查占比",
+      "value": 18.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "甲级病历率",
+      "value": 88.7,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "病历合格率",
+      "value": 94.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "护理合格率",
+      "value": 95.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "满意度",
+      "value": 90.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "完成率",
+      "value": 94.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "外科",
+      "metric_name": "次均费用",
+      "value": 4200.0,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "元"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "检查占比",
+      "value": 12.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "甲级病历率",
+      "value": 95.3,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "护理合格率",
+      "value": 98.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "满意度",
+      "value": 95.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "妇产科",
+      "metric_name": "次均费用",
+      "value": 3200.0,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "元"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "药占比",
+      "value": 42.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "耗材占比",
+      "value": 18.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "甲级病历率",
+      "value": 91.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "护理合格率",
+      "value": 97.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "满意度",
+      "value": 93.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "儿科",
+      "metric_name": "次均费用",
+      "value": 1800.0,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "元"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "急诊量",
+      "value": 8500,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "人次"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "死亡率",
+      "value": 2.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "药占比",
+      "value": 30.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "急诊科",
+      "metric_name": "满意度",
+      "value": 88.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "药占比",
+      "value": 38.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "耗材占比",
+      "value": 35.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "甲级病历率",
+      "value": 85.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "护理合格率",
+      "value": 94.8,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "满意度",
+      "value": 86.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "ICU",
+      "metric_name": "次均费用",
+      "value": 8500.0,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "元"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "手术量",
+      "value": 1250,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "例"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "抢救成功率",
+      "value": 98.5,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    },
+    {
+      "department": "手术室",
+      "metric_name": "满意度",
+      "value": 94.2,
+      "period": "2024Q1",
+      "period_start": "2024-01-01",
+      "period_end": "2024-03-31",
+      "source": "mock_data",
+      "unit": "%"
+    }
+  ]
+}

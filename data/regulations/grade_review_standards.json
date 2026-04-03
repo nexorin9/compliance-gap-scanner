@@ -1,0 +1,334 @@
+{
+  "regulation_name": "三级医院评审标准（2022年版）",
+  "issuing_organization": "国家卫生健康委员会",
+  "published_date": "2022-12-15",
+  "version": "2022",
+  "description": "三级综合医院评审标准实施细则，用于等级评审自查与整改",
+  "clauses": [
+    {
+      "clause_number": "1.1.1",
+      "title": "床位设置",
+      "content": "三级医院床位数不少于500张，每床建筑面积不少于60平方米，病房每床净使用面积不少于6平方米",
+      "keywords": ["床位数", "建筑面积", "每床净使用面积"],
+      "indicator": {
+        "metric_name": "实际开放床位数",
+        "threshold": 500,
+        "operator": ">=",
+        "unit": "张",
+        "description": "三级医院最低床位要求"
+      }
+    },
+    {
+      "clause_number": "1.1.2",
+      "title": "床位使用率",
+      "content": "床位使用率保持在85%-93%之间为佳，过高表示超负荷运转，过低表示资源浪费",
+      "keywords": ["床位使用率", "运转效率"],
+      "indicator": {
+        "metric_name": "床位使用率",
+        "threshold": 85,
+        "operator": ">=",
+        "unit": "%",
+        "description": "最低床位使用率要求"
+      }
+    },
+    {
+      "clause_number": "1.2.1",
+      "title": "平均住院日",
+      "content": "三级甲等医院平均住院日不超过10天，三级乙等医院不超过12天",
+      "keywords": ["平均住院日", "住院天数"],
+      "indicator": {
+        "metric_name": "平均住院日",
+        "threshold": 10,
+        "operator": "<=",
+        "unit": "天",
+        "description": "三级医院平均住院日上限"
+      }
+    },
+    {
+      "clause_number": "1.3.1",
+      "title": "床护比",
+      "content": "三级医院床护比不低于1:0.6，即每张床配备不少于0.6名护士",
+      "keywords": ["床护比", "护士配比", "护理人员"],
+      "indicator": {
+        "metric_name": "床护比",
+        "threshold": 0.6,
+        "operator": ">=",
+        "unit": ":1",
+        "description": "每床护士数量比例"
+      }
+    },
+    {
+      "clause_number": "1.3.2",
+      "title": "医护比",
+      "content": "三级医院医护比不低于1:2，即医生与护士比例合理",
+      "keywords": ["医护比", "医生配比"],
+      "indicator": {
+        "metric_name": "医护比",
+        "threshold": 2,
+        "operator": ">=",
+        "unit": ":1",
+        "description": "护士与医生比例"
+      }
+    },
+    {
+      "clause_number": "1.4.1",
+      "title": "万元以上设备配置",
+      "content": "三级医院万元以上的医疗设备总值不低于2亿元",
+      "keywords": ["医疗设备", "设备总值", "万元以上设备"],
+      "indicator": {
+        "metric_name": "万元以上设备总值",
+        "threshold": 200000000,
+        "operator": ">=",
+        "unit": "元",
+        "description": "医疗设备最低配置总值"
+      }
+    },
+    {
+      "clause_number": "2.1.1",
+      "title": "病案首页完整率",
+      "content": "病案首页信息完整率应达到100%，主要诊断编码正确率≥95%",
+      "keywords": ["病案首页", "完整率", "诊断编码"],
+      "indicator": {
+        "metric_name": "病案首页完整率",
+        "threshold": 100,
+        "operator": ">=",
+        "unit": "%",
+        "description": "病案首页填写完整比例"
+      }
+    },
+    {
+      "clause_number": "2.1.2",
+      "title": "病案及时归档率",
+      "content": "出院病案7个工作日内归档率应≥95%",
+      "keywords": ["病案归档", "归档率", "病案管理"],
+      "indicator": {
+        "metric_name": "病案7日内归档率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "出院病案7个工作日内归档比例"
+      }
+    },
+    {
+      "clause_number": "2.2.1",
+      "title": "手术并发症发生率",
+      "content": "手术后并发症发生率应≤3%，严重并发症发生率应≤0.8%",
+      "keywords": ["手术并发症", "并发症发生率"],
+      "indicator": {
+        "metric_name": "手术并发症发生率",
+        "threshold": 3,
+        "operator": "<=",
+        "unit": "%",
+        "description": "手术后并发症比例"
+      }
+    },
+    {
+      "clause_number": "2.2.2",
+      "title": "手术患者围术期死亡率",
+      "content": "择期手术患者围术期死亡率应≤0.03%",
+      "keywords": ["手术死亡率", "围术期死亡"],
+      "indicator": {
+        "metric_name": "围术期死亡率",
+        "threshold": 0.03,
+        "operator": "<=",
+        "unit": "%",
+        "description": "择期手术患者围术期死亡比例"
+      }
+    },
+    {
+      "clause_number": "3.1.1",
+      "title": "危急值报告及时率",
+      "content": "危急值从识别到通知临床的时间不超过15分钟，及时报告率应≥98%",
+      "keywords": ["危急值", "报告及时率", "危急值管理"],
+      "indicator": {
+        "metric_name": "危急值报告及时率",
+        "threshold": 98,
+        "operator": ">=",
+        "unit": "%",
+        "description": "危急值15分钟内通知临床的比例"
+      }
+    },
+    {
+      "clause_number": "3.2.1",
+      "title": "输血反应发生率",
+      "content": "输血反应发生率应≤0.5%",
+      "keywords": ["输血反应", "输血安全"],
+      "indicator": {
+        "metric_name": "输血反应发生率",
+        "threshold": 0.5,
+        "operator": "<=",
+        "unit": "%",
+        "description": "输血后不良反应比例"
+      }
+    },
+    {
+      "clause_number": "3.3.1",
+      "title": "院内压力性损伤发生率",
+      "content": "院内压力性损伤新发病例发生率应≤0.5%",
+      "keywords": ["压力性损伤", "压疮", "院内获得性压疮"],
+      "indicator": {
+        "metric_name": "院内压力性损伤发生率",
+        "threshold": 0.5,
+        "operator": "<=",
+        "unit": "%",
+        "description": "住院患者新发压疮比例"
+      }
+    },
+    {
+      "clause_number": "3.4.1",
+      "title": "跌倒坠床发生率",
+      "content": "住院患者跌倒坠床发生率应≤0.15%，其中造成伤害的发生率应≤30%",
+      "keywords": ["跌倒", "坠床", "患者安全"],
+      "indicator": {
+        "metric_name": "跌倒坠床发生率",
+        "threshold": 0.15,
+        "operator": "<=",
+        "unit": "%",
+        "description": "住院患者跌倒坠床比例"
+      }
+    },
+    {
+      "clause_number": "4.1.1",
+      "title": "预约诊疗率",
+      "content": "三级医院预约诊疗率应≥50%，复诊预约率应≥80%",
+      "keywords": ["预约诊疗", "预约率"],
+      "indicator": {
+        "metric_name": "预约诊疗率",
+        "threshold": 50,
+        "operator": ">=",
+        "unit": "%",
+        "description": "门诊患者预约就诊比例"
+      }
+    },
+    {
+      "clause_number": "4.1.2",
+      "title": "分时段预约就诊率",
+      "content": "分时段预约精确到小时的就诊率应≥60%",
+      "keywords": ["分时段预约", "预约就诊"],
+      "indicator": {
+        "metric_name": "分时段预约就诊率",
+        "threshold": 60,
+        "operator": ">=",
+        "unit": "%",
+        "description": "精确到小时的分时段预约比例"
+      }
+    },
+    {
+      "clause_number": "4.2.1",
+      "title": "检验项目室内质控覆盖率",
+      "content": "检验项目室内质控覆盖率达到100%，失控率应≤2%",
+      "keywords": ["室内质控", "质控覆盖", "检验质量"],
+      "indicator": {
+        "metric_name": "检验项目室内质控覆盖率",
+        "threshold": 100,
+        "operator": ">=",
+        "unit": "%",
+        "description": "开展质控的检验项目比例"
+      }
+    },
+    {
+      "clause_number": "4.2.2",
+      "title": "检验报告及时率",
+      "content": "常规检验项目从采样到报告发放时间不超过4小时，及时率应≥95%",
+      "keywords": ["检验报告", "报告及时率", "TAT"],
+      "indicator": {
+        "metric_name": "检验报告及时率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "4小时内发放检验报告的比例"
+      }
+    },
+    {
+      "clause_number": "4.3.1",
+      "title": "大型检查设备阳性率",
+      "content": "CT、MRI等大型检查设备阳性率应≥60%",
+      "keywords": ["大型检查", "阳性率", "CT", "MRI"],
+      "indicator": {
+        "metric_name": "大型检查设备阳性率",
+        "threshold": 60,
+        "operator": ">=",
+        "unit": "%",
+        "description": "CT/MRI检查阳性发现比例"
+      }
+    },
+    {
+      "clause_number": "5.1.1",
+      "title": "临床路径入组率",
+      "content": "三级医院应开展临床路径管理，临床路径入组率应≥50%",
+      "keywords": ["临床路径", "入组率"],
+      "indicator": {
+        "metric_name": "临床路径入组率",
+        "threshold": 50,
+        "operator": ">=",
+        "unit": "%",
+        "description": "入组临床路径的出院患者比例"
+      }
+    },
+    {
+      "clause_number": "5.1.2",
+      "title": "临床路径完成率",
+      "content": "临床路径入组患者完成率应≥70%",
+      "keywords": ["临床路径完成率", "变异率"],
+      "indicator": {
+        "metric_name": "临床路径完成率",
+        "threshold": 70,
+        "operator": ">=",
+        "unit": "%",
+        "description": "按路径完成诊疗的比例"
+      }
+    },
+    {
+      "clause_number": "5.2.1",
+      "title": "抗菌药物使用强度",
+      "content": "住院患者抗菌药物使用强度（DDDs）应≤40DDDs/百人天",
+      "keywords": ["抗菌药物", "使用强度", "DDDs", "DDDs/百人天"],
+      "indicator": {
+        "metric_name": "抗菌药物使用强度",
+        "threshold": 40,
+        "operator": "<=",
+        "unit": "DDDs/百人天",
+        "description": "住院患者抗菌药物使用强度上限"
+      }
+    },
+    {
+      "clause_number": "5.2.2",
+      "title": "抗菌药物使用率",
+      "content": "住院患者抗菌药物使用率应≤60%",
+      "keywords": ["抗菌药物使用率", "抗菌药物"],
+      "indicator": {
+        "metric_name": "住院患者抗菌药物使用率",
+        "threshold": 60,
+        "operator": "<=",
+        "unit": "%",
+        "description": "使用抗菌药物的住院患者比例"
+      }
+    },
+    {
+      "clause_number": "6.1.1",
+      "title": "处方合格率",
+      "content": "处方合格率应≥95%",
+      "keywords": ["处方合格率", "处方审核"],
+      "indicator": {
+        "metric_name": "处方合格率",
+        "threshold": 95,
+        "operator": ">=",
+        "unit": "%",
+        "description": "合格处方占总处方比例"
+      }
+    },
+    {
+      "clause_number": "6.1.2",
+      "title": "处方点评率",
+      "content": "处方点评率应≥25%，重点药物点评率应≥50%",
+      "keywords": ["处方点评", "处方审核"],
+      "indicator": {
+        "metric_name": "处方点评率",
+        "threshold": 25,
+        "operator": ">=",
+        "unit": "%",
+        "description": "被点评处方占总处方比例"
+      }
+    }
+  ]
+}

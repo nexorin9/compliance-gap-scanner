@@ -1,0 +1,62 @@
+{
+  "template_version": "1.0",
+  "pdf_settings": {
+    "page_size": "A4",
+    "margins": {
+      "top": 2,
+      "bottom": 2,
+      "left": 2,
+      "right": 2
+    },
+    "font": {
+      "primary": "ChineseFont",
+      "fallback": "Helvetica",
+      "sizes": {
+        "title": 24,
+        "heading1": 16,
+        "heading2": 14,
+        "heading3": 12,
+        "normal": 10,
+        "small": 8
+      }
+    },
+    "colors": {
+      "primary": "#1a5276",
+      "secondary": "#2980b9",
+      "accent": "#e74c3c",
+      "success": "#27ae60",
+      "warning": "#f39c12",
+      "gray": "#7f8c8d",
+      "light_gray": "#ecf0f1"
+    }
+  },
+  "report_sections": {
+    "summary": {
+      "include_cover": true,
+      "include_statistics": true,
+      "include_top_gaps": true,
+      "include_department_distribution": true,
+      "include_metric_distribution": true,
+      "include_remediation_suggestions": true,
+      "top_gaps_limit": 10
+    },
+    "department": {
+      "include_basic_info": true,
+      "include_statistics": true,
+      "include_gap_list": true,
+      "include_remediation": true,
+      "max_gaps_per_dept": 20
+    }
+  },
+  "severity_thresholds": {
+    "high": 70,
+    "medium": 40,
+    "low": 0
+  },
+  "table_settings": {
+    "alternating_rows": true,
+    "show_grid": true,
+    "header_background": "#1a5276",
+    "header_text_color": "#ffffff"
+  }
+}

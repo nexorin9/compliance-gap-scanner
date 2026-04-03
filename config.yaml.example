@@ -1,0 +1,54 @@
+# 合规差距扫描台账配置文件示例
+# 复制此文件为 config.yaml 并根据实际情况修改
+
+# ============ 业务配置 ============
+# 法规文件目录
+regulation_dir: data/regulations/
+
+# 院内运行数据文件路径
+data_source: data/sample_hospital_metrics.json
+
+# 输出目录
+output_dir: output/
+
+# ============ 向量数据库配置 ============
+vector_db:
+  # Chroma 向量数据库持久化目录
+  persist_directory: config/chroma_db
+  # Collection 名称
+  collection_name: regulation_clauses
+
+# ============ RAG 检索配置 ============
+rag:
+  # Sentence Transformers 模型名称
+  # 可选：all-MiniLM-L6-v2（轻量，默认）、all-mpnet-base-v2（更高精度）
+  model_name: all-MiniLM-L6-v2
+  # 检索返回结果数量
+  top_k: 5
+  # 当 embedding 不可用时，是否使用 BM25 备选检索
+  use_bm25_fallback: true
+
+# ============ 日志配置 ============
+logging:
+  # 日志级别：DEBUG / INFO / WARNING / ERROR / CRITICAL
+  level: INFO
+  # 日志格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  # 日志文件路径（可选，None 表示仅输出到控制台）
+  file_path: null
+
+# ============ 阈值覆盖规则（可选） ============
+# 以下配置会覆盖从法规中提取的默认阈值
+# 可用于针对特定医院或科室设置更严格的指标要求
+threshold_overrides:
+  # 全局覆盖示例
+  # - metric_name: "床位使用率"
+  #   threshold: 85.0
+  #   operator: ">="
+  #   department: null  # null 表示全局覆盖
+
+  # 指定科室覆盖示例
+  # - metric_name: "平均住院日"
+  #   threshold: 8.0
+  #   operator: "<="
+  #   department: "内科"
